@@ -211,7 +211,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
                   role: "توسعه‌دهنده فرانت‌اند و بک‌اند"
               },
               {
-                  title: "پلتفرم فروشگاهی ماژولار شخصی",
+                  title: "پلتفرم فروشگاهی ماژولار شخصی (در حال توسعه)",
                   imgSrc: "/personal-shop.webp",
                   description:
                           "طراحی و توسعه یک پلتفرم فروشگاهی ماژولار با استفاده از Nuxt.js و TypeScript. پیاده‌سازی احراز هویت، پنل مدیریت، مدیریت محصولات، بیش از ۱۰۰ کامپوننت قابل استفاده مجدد و مشارکت در توسعه بک‌اند مبتنی بر Java و Spring Boot همراه با APIهای RESTful.",
@@ -453,7 +453,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
                   role: "Frontend & Backend Developer"
               },
               {
-                  title: "Personal Modular E-commerce Platform",
+                  title: "Personal Modular E-commerce Platform (In Development)",
                   imgSrc: "/personal-shop.webp",
                   description:
                           "Designed and developed a modular e-commerce platform using Nuxt.js and TypeScript. Implemented authentication, admin dashboard, product management, over 100 reusable components, and collaborated on Spring Boot backend development with RESTful APIs.",
