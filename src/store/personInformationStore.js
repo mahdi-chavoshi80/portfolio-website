@@ -9,12 +9,13 @@ export const usePersonInformationStore = defineStore('personInformation', {
         name: 'مهدی چاوشی',
         role: "توسعه‌دهنده فرانت‌اند",
         aboutSummary: 'توسعه‌دهنده فرانت‌اند با بیش از سه سال تجربه حرفه‌ای، متخصص در ایجاد تجربیات دیجیتال جذاب و کاربرپسند. آماده تبدیل ایده‌های شما به واقعیت‌های دیجیتال.',
-        aboutDetailed: 'من مهدی چاوشی هستم، توسعه‌دهنده فرانت‌اند و مهندس کامپیوتر. تخصص من در طراحی و توسعه وب‌اپلیکیشن‌های مدرن، واکنش‌گرا و کاربرمحور با استفاده از فناوری‌هایی مانند Nuxt.js، Vue.js، Tailwind CSS و Vuetify است.\n' +
-          '\n' +
-          'با بیش از سه سال تجربه حرفه‌ای در توسعه فرانت‌اند و پیشینه تحصیلی قوی، کارشناسی ارشد معماری سیستم‌های کامپیوتری را از دانشگاه تبریز به پایان رسانده‌ام. موضوع پایان‌نامه‌ام «به‌کارگیری منطق فازی همراه با بلاک‌چین در یادگیری فدرال برای حفاظت از مدل جهانی در برابر به‌روزرسانی‌های آلوده (poisoned updates)» بوده است.\n' +
-          'همچنین، به عنوان نویسنده اول، مقاله‌ای با عنوان "پیاده‌سازی بهینه یک مدل سبک هوش مصنوعی برای تشخیص دست‌خط روی FPGA" را در کنفرانس IEEE منتشر کرده‌ام.\n' +
-          '\n' +
-          'مشتاق همکاری در پروژه‌های نوآورانه و فرصت‌های شغلی مرتبط با توسعه فرانت‌اند هستم تا تجربیات کاربری حرفه‌ای و تأثیرگذار خلق کنم.',
+        aboutDetailed: "من مهدی چاوشی، توسعه‌دهنده فرانت‌اند و مهندس کامپیوتر هستم. تخصص من در طراحی و توسعه وب‌اپلیکیشن‌های مدرن، مقیاس‌پذیر، واکنش‌گرا و کاربرمحور با استفاده از فناوری‌هایی مانند Angular، React، Next.js، Vue.js، Nuxt.js، TypeScript، Tailwind CSS و Vuetify است.\n" +
+                "\n" +
+                "با بیش از ۴ سال تجربه حرفه‌ای در توسعه فرانت‌اند، در طراحی و پیاده‌سازی سامانه‌های سازمانی، پنل‌های مدیریتی، پلتفرم‌های سرمایه‌گذاری جمعی، فروشگاه‌های اینترنتی و برنامه‌های Progressive Web App (PWA) مشارکت داشته‌ام. همچنین در توسعه بیش از ۱۰ پروژه Production و طراحی بیش از ۲۰۰ کامپوننت قابل استفاده مجدد نقش داشته‌ام و در کنار توسعه فرانت‌اند، تجربه همکاری در توسعه بک‌اند با Node.js، Express.js، PostgreSQL، Prisma ORM و همچنین Java و Spring Boot را نیز دارم.\n" +
+                "\n" +
+                "از نظر تحصیلی، کارشناسی ارشد معماری سیستم‌های کامپیوتری را از دانشگاه تبریز به پایان رسانده‌ام. موضوع پایان‌نامه من «به‌کارگیری منطق فازی همراه با بلاک‌چین در یادگیری فدرال برای حفاظت از مدل جهانی در برابر به‌روزرسانی‌های آلوده (Poisoned Updates)» بوده است. همچنین به‌عنوان نویسنده اول، مقاله‌ای با عنوان «پیاده‌سازی بهینه یک مدل سبک هوش مصنوعی برای تشخیص دست‌خط روی FPGA» را در کنفرانس IEEE منتشر کرده‌ام.\n" +
+                "\n" +
+                "همواره به یادگیری فناوری‌های جدید، توسعه نرم‌افزار با معماری تمیز، بهینه‌سازی عملکرد و خلق تجربه‌های کاربری باکیفیت علاقه‌مندم و مشتاق همکاری در پروژه‌های نوآورانه، به‌ویژه توسعه فرانت‌اند مدرن هستم.",
         address: 'ایران، تبریز، چایکنار، بعد از پل منصور، روبروی شهرداری منطقه یک، برج مشاوران، واحد B5',
         phoneNumber: '۰۹۱۴۱۰۲۳۶۸۲',
         emailAddress: 'Mahdichavoshi14@gmail.com',
@@ -290,7 +291,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
               {
                   title: "پلتفرم خبری و تحلیلی ویدیویی",
                   link: "https://azarpayam.tv",
-                  imgSrc: "/news-platform.webp",
+                  imgSrc: "/azarpayam.webp",
                   description:
                           "توسعه فرانت‌اند یک سامانه خبری مبتنی بر ویدیو شامل صفحات اخبار، تحلیل‌ها، دسته‌بندی محتوا، اتصال به API و بهینه‌سازی عملکرد و تجربه کاربری.",
                   technologies:
@@ -325,13 +326,14 @@ export const usePersonInformationStore = defineStore('personInformation', {
         name: 'Mahdi Chavoshi',
         role: "Frontend Developer",
         aboutSummary: 'Experienced frontend developer with over three years of expertise in building engaging and user-centric digital experiences. Eager to transform your ideas into polished, high-performing web applications.',
-        aboutDetailed: 'I\'m Mahdi Chavoshi, a Frontend Developer and Computer Engineer. I specialize in crafting responsive, modern web applications using technologies like Nuxt.js, Vue.js, Tailwind CSS, and Vuetify.\n' +
-          '\n' +
-          'With more than three years of professional experience and a strong academic background, I have completed my Master\'s in Computer Systems Architecture at the University of Tabriz. My thesis focused on "Utilizing fuzzy logic combined with blockchain in federated learning to protect the global model from contaminated/poisoned updates."\n' +
-          'I am also the first author of an IEEE conference paper titled "Efficient Implementation of a Lightweight AI Classification Model for Handwriting Detection on FPGA."\n' +
-          '\n' +
-          'I\'m passionate about clean code, exceptional user experiences, and collaborating on innovative projects that drive real impact.',
-        address: 'B5, Moshaveran Tower, Chaykenar St., Tabriz, East Azerbaijan Province, Iran',
+        aboutDetailed: "I'm Mahdi Chavoshi, a Frontend Developer and Computer Engineer specializing in designing and developing modern, scalable, responsive, and user-centric web applications using technologies such as Angular, React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS, and Vuetify.\n" +
+                "\n" +
+                "With over 4 years of professional experience in frontend development, I have contributed to the design and implementation of enterprise systems, administrative dashboards, crowdfunding platforms, e-commerce solutions, and Progressive Web Applications (PWAs). Throughout my career, I have participated in the development of more than 10 production projects and designed over 200 reusable UI components. Alongside frontend development, I also have hands-on experience collaborating on backend development using Node.js, Express.js, PostgreSQL, Prisma ORM, as well as Java and Spring Boot.\n" +
+                "\n" +
+                "I hold a Master's degree in Computer Systems Architecture from the University of Tabriz. My thesis focused on applying fuzzy logic combined with blockchain in federated learning to protect the global model against poisoned updates. I am also the first author of the IEEE conference paper titled \"Efficient Implementation of a Lightweight AI Classification Model for Handwriting Detection on FPGA.\"\n" +
+                "\n" +
+                "I am passionate about learning new technologies, building software with clean architecture, optimizing application performance, and creating high-quality user experiences. I am always eager to contribute to innovative projects, particularly those focused on modern frontend development.",
+          address: 'B5, Moshaveran Tower, Chaykenar St., Tabriz, East Azerbaijan Province, Iran',
         phoneNumber: '09141023682',
         emailAddress: 'Mahdichavoshi14@gmail.com',
         englishPhoneNumber: '+989141023682',
@@ -532,7 +534,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
               {
                   title: "Video News & Analytics Platform",
                   link: "https://azarpayam.tv",
-                  imgSrc: "/news-platform.webp",
+                  imgSrc: "/azarpayam.webp",
                   description:
                           "Developed a video-based news platform with categorized content, analytics pages, API integration, and optimized frontend performance.",
                   technologies:
