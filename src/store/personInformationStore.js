@@ -232,6 +232,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
               },
               {
                   title: "مرکاتو۲۴",
+                  link: "https://merkato24.mahdichavoshi.ir",
                   imgSrc: "/merkato24.webp",
                   description:
                           "توسعه یک پلتفرم بازار آنلاین در مقیاس بزرگ شامل پنل‌های عمومی، کاربر و مدیریت. پیاده‌سازی بیش از ۳۰ صفحه واکنش‌گرا و ۵۰ کامپوننت قابل استفاده مجدد، اتصال به APIهای بک‌اند و بهینه‌سازی عملکرد و تجربه کاربری.",
@@ -475,6 +476,7 @@ export const usePersonInformationStore = defineStore('personInformation', {
               },
               {
                   title: "Merkato24",
+                  link: "https://merkato24.mahdichavoshi.ir",
                   imgSrc: "/merkato24.webp",
                   description:
                           "Developed a large-scale marketplace platform with Public, User, and Admin panels. Implemented more than 30 responsive pages and 50 reusable components while integrating backend APIs and optimizing application performance.",
