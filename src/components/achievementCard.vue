@@ -1,5 +1,5 @@
 <template>
-  <div class="p-6 md:p-10 md:mx-4 bg-background-3 shadow-2xl rounded-lg" :class="{'shadow-black' : isDark}">
+  <div class="p-6 md:p-10 md:mx-4 rounded-lg bg-background-2">
     <a :href="detail.link ? detail.link : 'javascript:void(0);'" :target="detail.link ? '_blank' : '_self'">
       <div class="mt-2 col-span-3">
         <div class="text-base md:text-xl font-bold text-info-3">{{detail.title}}</div>
@@ -14,12 +14,6 @@
 
 <script setup>
 
-import {computed} from "vue";
-import {useDataStore} from "../store/dataStore.js";
-
 defineProps(['detail'])
 
-let isDark = computed(()=>{
-  return useDataStore().getDarkStatus
-})
 </script>

@@ -50,7 +50,7 @@ export const useLocalization = defineStore('localize', {
                     myRole : 'My role',
                     contactMe : 'Contact Me',
                     nameTitle : 'Name',
-                    emailOrMobile : 'ٍE-mail / Mobile',
+                    emailOrMobile : 'E-mail / Mobile',
                     message : 'Message',
                     requestCollaboration : 'Request Collaboration',
                     send : 'Send',
